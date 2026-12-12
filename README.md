@@ -11,8 +11,8 @@ No Samsung phone needed. Works with any Android 8.0+ phone (tested on Infinix NO
 | `OpenAndroidDeX-Portable-Patched.zip` | Laptop app that opens a real desktop on your laptop (phone apps in windows, taskbar, phone as touchpad) | ~132 MB |
 
 Direct links:
-- https://github.com/GANTLA-RAVIKUMAR/desktop-mode-pack/releases/download/v1.0.0/DesktopMode-Share-Pack.zip
-- https://github.com/GANTLA-RAVIKUMAR/desktop-mode-pack/releases/download/v1.0.0/OpenAndroidDeX-Portable-Patched.zip
+- https://github.com/GANTLA-RAVIKUMAR/Dex-Mode/releases/download/v1.0.0/DesktopMode-Share-Pack.zip
+- https://github.com/GANTLA-RAVIKUMAR/Dex-Mode/releases/download/v1.0.0/OpenAndroidDeX-Portable-Patched.zip
 
 ---
 
