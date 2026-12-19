@@ -3,16 +3,42 @@
 Use your Android phone like a computer — on your laptop **and** on a TV/monitor.
 No Samsung phone needed. Works with any Android 8.0+ phone (tested on Infinix NOTE 60 Pro, Android 16).
 
-**Two downloads (Releases section, v1.0.0):**
+**Three downloads (Releases section, v1.0.0):**
 
 | File | What it is | Size |
 |---|---|---|
+| `OpenAndroidDeX-Launcher-Patched.apk` | **Easiest — single APK on the phone only.** Laptop needs nothing installed: open the built-in Web viewer and use the desktop in Chrome/Edge | ~71 MB |
 | `DesktopMode-Share-Pack.zip` | RustDesk (see laptop on phone, fully wireless) + Infinix Dex Mode APK (TV/monitor) + step-by-step readme | ~58 MB |
 | `OpenAndroidDeX-Portable-Patched.zip` | Laptop app that opens a real desktop on your laptop (phone apps in windows, taskbar, phone as touchpad) | ~132 MB |
 
 Direct links:
+- https://github.com/GANTLA-RAVIKUMAR/Dex-Mode/releases/download/v1.0.0/OpenAndroidDeX-Launcher-Patched.apk
 - https://github.com/GANTLA-RAVIKUMAR/Dex-Mode/releases/download/v1.0.0/DesktopMode-Share-Pack.zip
 - https://github.com/GANTLA-RAVIKUMAR/Dex-Mode/releases/download/v1.0.0/OpenAndroidDeX-Portable-Patched.zip
+
+---
+
+## Quickest way — ONE APK on the phone, NOTHING on the laptop (browser mode)
+
+1. Install `OpenAndroidDeX-Launcher-Patched.apk` on the phone and open
+   **Open Android DeX** from the app list. A desktop opens on the phone
+   (taskbar, app drawer, windows).
+2. For mouse/keyboard control from the laptop, turn on the accessibility
+   service once: **Settings → Accessibility → Open Android DeX → ON**.
+3. In the desktop, open the app drawer → **Web viewer** tile → **Start** →
+   **Allow** screen capture. The window shows an address like
+   `http://192.168.1.20:8787` and a 6-digit **access code**.
+4. On the laptop open **Chrome or Edge** (nothing to install), type that
+   address, enter the 6-digit code. The desktop appears in the browser:
+   - clicks become touches, keys type into the focused field
+   - files: browse/download from the phone, drag files onto the page to send
+   - phone and laptop must be on the same Wi-Fi, or use the phone's
+     **hotspot**, or **USB tethering** (phone: Settings → Hotspot & tethering →
+     USB tethering ON → the viewer shows a "Wired / USB" address).
+
+Note: in this mode the phone's own screen shows the same desktop (the browser
+views the phone's display). If you want the phone to stay a normal phone while
+the desktop is on the laptop, use the PC app in Part 2 instead.
 
 ---
 
